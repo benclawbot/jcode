@@ -146,7 +146,7 @@ jcode-import-core = { path = "crates/jcode-import-core" }
 jcode-logging = { path = "crates/jcode-logging" }
 
 # OAuth
-base64 = "0.22"
+base64 = "0.23"
 sha2 = "0.10"
 rand = "0.9.3"
 hex = "0.4"
